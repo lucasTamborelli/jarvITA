@@ -39,9 +39,7 @@ text = [
     "can you remove the doctor’s appointment from my calendar?",
     "delete the last event I created",
     "remove the 7 AM alarm",
-    "I don’t need today’s afternoon appointment anymore, you can delete it",
     "cancel my English class on Thursday",
-    "delete all reminders for today",
     "I want to remove the recurring Wednesday meeting",
     "delete the task named 'Wash the car'",
     "delete the team lunch event",
@@ -53,6 +51,8 @@ text = [
     "remove the task 'do the shopping'",
     "delete all events related to the 'Alpha' project",
     "cancel the restaurant reservation for Saturday",
+    "clear my schedule for today",
+    "remove everything on my to-do's",
 
 
     # EDIT
@@ -71,7 +71,6 @@ text = [
     "correct the bill payment date to tomorrow",
     "change the event from 'private' to 'public'",
     "reschedule my business lunch to 1 PM",
-    "change the appointment name to 'Budget Discussion'",
     "tomorrow’s meeting won’t be at 9 AM anymore, move it to 10 AM",
     "update the status of the task 'write report' to 'completed'",
     "I need to change the location of tomorrow’s meeting",
@@ -81,6 +80,7 @@ text = [
     "reschedule the dentist appointment from next week to the following one",
     "move the task 'plan trip' to next Monday",
     "fix the flight time on my calendar",
+    "modify my gym schedule for this week",
 
 
     # SEARCH
@@ -99,7 +99,6 @@ text = [
     "do I have anything scheduled for the next holiday?",
     "what’s my first meeting tomorrow?",
     "list the tasks I haven’t completed yet",
-    "search my calendar for 'lunch'",
     "show my appointments for the next 7 days",
     "check my availability on Thursday morning",
     "what events do I have next weekend?",
@@ -109,30 +108,33 @@ text = [
     "search for high-priority tasks",
     "when was the last event I added?",
     "list the birthdays this month",
+    "find what do I have to do in my project",
 
 ]
 
 
 labels = [
     # create
-    "create", "create", "create", "create", "create", "create", "create", "create",
-    "create", "create", "create", "create", "create", "create", "create", "create",
-    "create", "create", "create", "create", "create", "create", "create", "create",
-    "create",
+    "create", "create", "create", "create", "create",
+    "create", "create", "create", "create", "create",
+    "create", "create", "create", "create", "create",
+    "create", "create", "create", "create", "create",
+    "create", "create", "create", "create", "create",
 
     # delete
-    "delete", "delete", "delete", "delete", "delete", "delete",
-    "delete", "delete", "delete", "delete", "delete", "delete",
-    "delete", "delete", "delete", "delete", "delete", "delete",
-    "delete", "delete", "delete", "delete", "delete", "delete",
-    "delete",
+    "delete", "delete", "delete", "delete", "delete",
+    "delete", "delete", "delete", "delete", "delete",
+    "delete", "delete", "delete", "delete", "delete", 
+    "delete", "delete", "delete", "delete", "delete",
+    "delete", "delete", "delete", "delete", "delete",
 
     # edit
-    "edit", "edit", "edit", "edit", "edit", "edit", "edit",
-    "edit", "edit", "edit", "edit", "edit", "edit", "edit",
-    "edit", "edit", "edit", "edit", "edit", "edit", "edit",
-    "edit", "edit", "edit", "edit",
-
+    "edit", "edit", "edit", "edit", "edit", "edit",
+    "edit", "edit", "edit", "edit", "edit", "edit",
+    "edit", "edit", "edit", "edit", "edit", "edit",
+    "edit", "edit", "edit", "edit", "edit", "edit",
+    "edit",
+    
     # search
     "search", "search", "search", "search", "search", "search",
     "search", "search", "search", "search", "search", "search",

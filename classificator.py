@@ -2,13 +2,14 @@ from functions import *
 
 if __name__ == '__main__':
 
-    clasf_model = classifier_model()
-    trained_model = train_model(clasf_model)
+    clasf_model = Classifier(200, 'c1')
+    clasf_model.load()
 
-    classifier_report(trained_model)
+    print(clasf_model.report())
 
     while True:
         instruction = input("\nInstruction:\n")
         
-        clas = trained_model.predict([instruction])
+        clas = clasf_model.model.predict([instruction])
         print("classification:", clas)
+

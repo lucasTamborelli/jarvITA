@@ -6,28 +6,42 @@ from sklearn.metrics import classification_report
 import joblib
 import os
 
+
 import dataset as ds
 
-def classifier_model():
-    model = Pipeline([
-    ('tfidf', TfidfVectorizer(stop_words=None, ngram_range=(1,2))),
-    ('clf', LogisticRegression(max_iter=200))
-    ])
-    return model
 
 
-def train_model(model):
-     
-    if os.path.exists('classifier.pkl'):
-        model = joblib.load('classifier.pkl')
-        return model
-
-    model.fit(ds.text, ds.labels)  
-    joblib.dump(model, 'classifier.pkl') 
-    return model
+# class Model:
+#     def __init__(self):
+#         self.is_trained = False
+#         self.model = None
 
 
-def classifier_report(model):
-    X_train, X_test, y_train, y_test = train_test_split(ds.text, ds.labels, test_size=0.6, random_state=42)
-    y_pred = model.predict(X_test)
-    print(classification_report(y_test, y_pred))
+class Classifier():
+    def __init__(self, maxIter, name): # override, super
+        
+        self.model = Pipeline([
+            ('tfidf', TfidfVectorizer(stop_words=None, ngram_range=(1,2))),
+            ('clf', LogisticRegression(max_iter=maxIter))
+        ])
+        self.weights = None
+        self.name = name
+
+    def load(self):
+        if os.path.exists(f'{self.name}.pkl'):
+            self.weights = joblib.load(f'{self.name}.pkl')
+            self.is_trained = True
+            return
+
+    def train(self): 
+        self.weights = self.model.fit(ds.text, ds.labels)  
+        joblib.dump(self.weights, f'{self.name}.pkl') # dump direto sobreescrevendo? 
+        self.is_trained = True
+        return
+    
+    def report(self) -> str:
+        _, X_test, _, y_test = train_test_split(ds.text, ds.labels, test_size=0.6, random_state=42)
+        if not self.weights: return     
+        
+        y_pred = self.weights.predict(X_test)
+        return classification_report(y_test, y_pred)

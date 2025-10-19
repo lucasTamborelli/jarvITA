@@ -4,9 +4,9 @@ class Event:
     def __init__(self):
         self.id: str = str(uuid4())
         self.name: str = ''
-        self.category:str = ''
+        self.category: str = ''
         self.subcategory: str = ''
-        self.timestamp:int = round(time())
-        self.datetime:int = 0
+        self.timestamp: int = round(time())
+        self.datetime: int = 0
 
     
